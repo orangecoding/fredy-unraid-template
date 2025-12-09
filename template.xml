@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+<Container version="2">
+  <Name>fredy</Name>
+  <Repository>ghcr.io/orangecoding/fredy:master</Repository>
+  <Registry/>
+  <Network>bridge</Network>
+  <MyIP/>
+  <Shell>sh</Shell>
+  <Privileged>false</Privileged>
+  <Support>https://forums.unraid.net/topic/195688-support-fredy-find-real-estate-damn-easy/</Support>
+  <Project>https://github.com/orangecoding/fredy</Project>
+  <Overview>Fredy keeps searching for new apartments, houses, and flats in Germany on platforms like ImmoScout24, Immowelt, Immonet, eBay Kleinanzeigen, and WG-Gesucht and instantly delivers the results to you via Slack, Telegram, Email, Discord or ntfy, so you can focus on the more important things in life ;)&#13;
+&#13;
+Features&#13;
+&#13;
+- Scrapes ImmoScout24, Immowelt, Immonet, eBay Kleinanzeigen, WG-Gesucht&#13;
+- Instant notifications: Slack, Telegram, Email (SendGrid, Mailjet), ntfy, discord&#13;
+- Uses the ImmoScout Mobile API (reverse engineered)&#13;
+- Runs anywhere: Docker, Node.js, self-hosted&#13;
+- Intuitive Web UI to manage searches&#13;
+- Easy to use thanks to a user-friendly Web UI&#13;
+- Deduplication across platforms&#13;
+- Customizable search intervals</Overview>
+  <Category>Productivity:Utilities</Category>
+  <WebUI>http://[IP]:[PORT:9998]/</WebUI>
+  <TemplateURL/>
+  <Icon>https://raw.githubusercontent.com/orangecoding/fredy/refs/heads/master/doc/unraid_fredy_logo.png</Icon>
+  <ExtraParams>--restart unless-stopped</ExtraParams>
+  <PostArgs/>
+  <CPUset/>
+  <DonateText/>
+  <DonateLink>https://github.com/sponsors/orangecoding</DonateLink>
+  <Requires/>
+  <Config Name="Port" Target="9998" Default="9998" Mode="tcp" Description="Port, default to 9998" Type="Port" Display="always" Required="false" Mask="false">9998</Config>
+  <Config Name="Config" Target="/conf" Default="/mnt/user/appdata/fredy/conf" Mode="rw" Description="Fredy Configuration Files" Type="Path" Display="always" Required="false" Mask="false">/mnt/user/appdata/fredy/conf</Config>
+  <Config Name="Database" Target="/db" Default="/mnt/user/appdata/fredy/db" Mode="rw" Description="SqLite Db Path" Type="Path" Display="always" Required="false" Mask="false">/mnt/user/appdata/fredy/db</Config>
+  <TailscaleStateDir/>
+</Container>

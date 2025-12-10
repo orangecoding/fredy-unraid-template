@@ -21,7 +21,7 @@ Features&#13;
 - Easy to use thanks to a user-friendly Web UI&#13;
 - Deduplication across platforms&#13;
 - Customizable search intervals</Overview>
-  <Category>Productivity:Utilities</Category>
+  <Category>Productivity: Tools:</Category>
   <WebUI>http://[IP]:[PORT:9998]/</WebUI>
   <TemplateURL/>
   <Icon>https://raw.githubusercontent.com/orangecoding/fredy/refs/heads/master/doc/unraid_fredy_logo.png</Icon>
